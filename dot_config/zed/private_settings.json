@@ -1,0 +1,65 @@
+{
+  "buffer_font_family": "JetBrainsMono Nerd Font",
+  "buffer_font_size": 12.5,
+
+  "icon_theme": {
+    "mode": "dark",
+    "light": "Zed (Default)",
+    "dark": "Zed (Default)"
+  },
+  "theme": {
+    "mode": "dark",
+    "light": "Catppuccin Latte",
+    "dark": "Catppuccin Mocha"
+  },
+
+  "vim_mode": true,
+  "vim": {
+    "use_smartcase_find": true,
+    "toggle_relative_line_numbers": true
+  },
+
+  "project_panel": {
+    "dock": "left"
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "outline_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "button": false
+  },
+  "agent": {
+    "dock": "right",
+    "sidebar_side": "right"
+  },
+  "terminal": {
+    "dock": "right",
+    "font_family": "JetBrainsMono Nerd Font",
+    "font_size": 12.5
+  },
+
+  "scrollbar": {
+    "show": "never"
+  },
+  "title_bar": {
+    "show_branch_status_icon": true,
+    "show_branch_name": true
+  },
+  "toolbar": {
+    "quick_actions": false,
+    "breadcrumbs": false
+  },
+
+  "languages": {
+    "Nix": {
+      "language_servers": ["nixd", "!..."]
+    },
+
+    "Python": {
+      "language_servers": ["ty", "!..."]
+    }
+  }
+}

@@ -1,0 +1,28 @@
+[
+  // Chezmoi
+  {
+    "label": "Chezmoi: apply source",
+    "command": "chezmoi",
+    "args": ["--verbose", "--force", "apply"],
+    "save": "all",
+  },
+  {
+    "label": "Chezmoi: apply source file",
+    "command": "chezmoi",
+    "args": ["--verbose", "--force", "apply", "--source-path", "$ZED_FILE"],
+    "save": "current",
+  },
+  {
+    "label": "Chezmoi: re-add target file",
+    "command": "chezmoi",
+    "args": ["--verbose", "--force", "re-add", "$ZED_FILE"],
+    "save": "current",
+  },
+
+  // Git
+  {
+    "label": "LazyGit",
+    "command": "lazygit",
+    "args": ["--path", "$ZED_WORKTREE_ROOT"],
+  },
+]

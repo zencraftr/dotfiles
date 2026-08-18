@@ -1,0 +1,24 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      "shift shift": "file_finder::Toggle",
+    },
+  },
+
+  // Vim Mode
+  {
+    "context": "Editor && vim_mode == insert",
+    "bindings": {
+      "j k": "vim::NormalBefore",
+    },
+  },
+
+  // Tasks
+  {
+    "context": "Workspace",
+    "bindings": {
+      "alt-g": ["task::Spawn", { "task_name": "LazyGit" }],
+    },
+  },
+]

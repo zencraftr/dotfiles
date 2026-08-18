@@ -1,0 +1,11 @@
+[mgr]
+ratio = [2, 3, 4]
+
+[opener]
+play = [
+	{ run = 'mpv "$@"', orphan = true, for = "unix" },
+]
+edit = [
+	{ run = '$EDITOR "$@"', block = true, for = "unix" },
+]
+
