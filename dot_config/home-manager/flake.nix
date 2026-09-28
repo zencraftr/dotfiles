@@ -40,6 +40,7 @@
             # Required packages
             chezmoi
             nerd-fonts.jetbrains-mono
+            nodejs
           ];
         }
 

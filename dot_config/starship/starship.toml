@@ -50,6 +50,7 @@ ignore_base = false
 format = '[${symbol}${pyenv_prefix}(${version} )(\($virtualenv\) )]($style)'
 symbol = ' '
 style = 'yellow bold'
+python_binary = [['uv', 'run', '--no-python-downloads', '--no-project', 'python']]
 
 [nix_shell]
 symbol = ' '

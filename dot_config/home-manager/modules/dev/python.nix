@@ -5,5 +5,7 @@
     ruff
     ty
     uv
+
+    marimo
   ];
 }
