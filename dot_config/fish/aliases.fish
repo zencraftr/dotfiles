@@ -1,6 +1,6 @@
 alias hm 'home-manager'
-alias build 'home-manager switch --flake ~/.config/home-manager/#zencraftr'
-alias update 'nix flake update --flake ~/.config/home-manager/'
+alias hm-update 'nix flake update --flake ~/.config/home-manager/'
+alias hm-switch 'home-manager switch --flake ~/.config/home-manager/#zencraftr'
 
 alias ls 'eza --color=always --icons=auto --group-directories-first'
 alias ll 'ls --long'
