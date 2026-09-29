@@ -1,27 +1,18 @@
 [ai]
 allow_provider_config = true
-enabled = true
-inline_tooltip = true
-mode = "manual"
-rules = ""
-
-[ai.anthropic]
+enabled = false
 
 [ai.custom_providers]
 
 [ai.models]
-chat_model = "anthropic/claude-opus-4-1"
 custom_models = []
 displayed_models = []
-edit_model = "anthropic/claude-opus-4-1"
 
 [completion]
 activate_on_typing = true
 auto_close_pairs = true
 copilot = false
 signature_hint_on_typing = true
-
-[datasources]
 
 [diagnostics]
 enabled = true
@@ -38,14 +29,12 @@ default_width = "medium"
 reference_highlighting = true
 theme = "system"
 
-[experimental]
-
 [formatting]
 line_length = 79
 
 [keymap]
 destructive_delete = true
-preset = "default"
+preset = "vim"
 
 [keymap.overrides]
 
@@ -65,7 +54,7 @@ enabled = false
 enabled = true
 
 [mcp]
-presets = []
+presets = ["marimo", "context7"]
 
 [mcp.mcpServers]
 
@@ -75,7 +64,6 @@ manager = "uv"
 [runtime]
 auto_instantiate = false
 auto_reload = "off"
-default_auto_download = []
 default_csv_encoding = "utf-8"
 default_sql_output = "auto"
 on_cell_change = "autorun"

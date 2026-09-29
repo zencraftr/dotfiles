@@ -3,21 +3,7 @@
 
   "shell": "fish",
 
-  "model": "lmstudio/qwen/qwen3.5-9b",
-
-  "provider": {
-    "lmstudio": {
-      "npm": "@ai-sdk/openai-compatible",
-      "options": {
-        "baseURL": "http://127.0.0.1:1234/v1"
-      },
-      "models": {
-        "qwen/qwen3.5-9b": {
-          "name": "Qwen 3.5 9B"
-        }
-      }
-    }
-  },
+  "model": "opencode-go/kimi-k2.7-code",
 
   "mcp": {
     "github": {
