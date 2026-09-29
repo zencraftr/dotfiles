@@ -17,6 +17,9 @@ if type -q starship
   source ~/.config/fish/starship.fish
 end
 
+# Prefer packages installed by Home Manager over system commands (e.g. git).
+fish_add_path --prepend $HOME/.nix-profile/bin
+
 if type -q zoxide
   zoxide init fish | source
 end
@@ -25,9 +28,10 @@ if type -q atuin
   atuin init fish | source
 end
 
-# if status is-interactive && not set -q TMUX && not set -q SSH_TTY && type -q tmux
-#   exec tmux
-# end
-
 # uv
 fish_add_path $HOME/.local/bin
+
+# lmstudio
+if test -d $HOME/.lmstudio/bin
+    fish_add_path $HOME/.lmstudio/bin
+end
