@@ -3,7 +3,7 @@
   "buffer_font_size": 12.5,
 
   "icon_theme": {
-    "mode": "dark",
+    "mode": "system",
     "light": "Zed (Default)",
     "dark": "Zed (Default)"
   },
@@ -18,6 +18,7 @@
     "use_smartcase_find": true,
     "toggle_relative_line_numbers": true
   },
+  "relative_line_numbers": "enabled",
 
   "project_panel": {
     "dock": "left"
@@ -53,6 +54,8 @@
     "breadcrumbs": false
   },
 
+  "autosave": "on_focus_change",
+
   "languages": {
     "Nix": {
       "language_servers": ["nixd", "!..."]
@@ -61,5 +64,10 @@
     "Python": {
       "language_servers": ["ty", "!..."]
     }
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false,
+    "anthropic_retention": false
   }
 }

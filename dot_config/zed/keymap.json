@@ -5,13 +5,27 @@
       "shift shift": "file_finder::Toggle",
     },
   },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-t": "workspace::NewTerminal",
+    },
+  },
 
-  // Vim Mode
+  // Vim mode
   {
     "context": "Editor && vim_mode == insert",
     "bindings": {
       "j k": "vim::NormalBefore",
     },
+  },
+  {
+    "context": "vim_operator == a || vim_operator == i || vim_operator == cs",
+    // Traditional Vim behavior for any selection over any quote or bracket.
+    "bindings": {
+      "q": "vim::AnyQuotes",
+      "b": "vim::AnyBrackets",
+    }
   },
 
   // Tasks
