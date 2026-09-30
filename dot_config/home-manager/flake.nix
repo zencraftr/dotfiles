@@ -39,10 +39,12 @@
           home.packages = with pkgs; [
             # Required packages
             chezmoi
-            nerd-fonts.jetbrains-mono
             nodejs
           ];
         }
+
+        # Fonts
+        ./modules/fonts.nix
 
         # Command line programs
         ./modules/cli/bat.nix

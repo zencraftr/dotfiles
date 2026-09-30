@@ -207,6 +207,7 @@ Ensure `~/.config/zed/tasks.json` exists and contains valid JSON. Format:
 ## Existing Agents
 
 - `dot_config/opencode/agents/Test.md` — Testing agent for building tests
+- `dot_config/opencode/agents/Obsidian.md` — Primary agent for the Obsidian vault in the cwd; loads obsidian skills on demand and self-updates a "Learned conventions" section (edits the deployed file, then `chezmoi re-add`)
 
 ## Quick Reference
 
