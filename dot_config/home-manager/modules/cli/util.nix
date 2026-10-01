@@ -8,6 +8,7 @@
     starship
     tldr
     unzip
+    wget
     zoxide
   ];
 }
