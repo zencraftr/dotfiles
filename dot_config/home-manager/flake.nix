@@ -43,6 +43,9 @@
           ];
         }
 
+        # System
+        ./modules/system/aerospace.nix
+
         # Fonts
         ./modules/fonts.nix
 
