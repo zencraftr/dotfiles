@@ -81,7 +81,7 @@ ui:
 # Configures which files appear in the restoration list.
 history:
   include:
-    within_days: 100 # Only show files deleted in the last 100 days
+    within_days: 30 # Only show files deleted in the last 100 days
   exclude:
     files:
     - .DS_Store      # Exclude .DS_Store files
