@@ -20,8 +20,7 @@ gui:
       - "#f38ba9"
     selectedLineBgColor:
       - "#45475b"
-
-  authorColors:
-    'Adam Bisinella': '#eba0ac'
-    '*': '#b4befe'
+    authorColors:
+      'Adam Bisinella': '#eba0ac'
+      '*': '#b4befe'
   nerdFontsVersion: "3"
