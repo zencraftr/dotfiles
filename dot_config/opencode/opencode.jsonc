@@ -6,28 +6,45 @@
   "model": "opencode-go/kimi-k2.7-code",
 
   "mcp": {
-    "github": {
-      "type": "remote",
-      "url": "https://api.githubcopilot.com/mcp",
-      "headers": {
-        "Authorization": "Bearer {env:GITHUB_PAT}"
-      }
-    }
+    "servers": {
+      "github": {
+        "type": "remote",
+        "url": "https://api.githubcopilot.com/mcp",
+        "headers": {
+          "Authorization": "Bearer {env:GITHUB_PAT}",
+        },
+      },
+      "markitdown": {
+        "type": "local",
+        "command": ["markitdown-mcp"],
+      },
+    },
   },
 
-  "permission": {
-    "read": "allow",
-    "edit": "allow",
-    "glob": "allow",
-    "grep": "allow",
-    "bash": "allow",
-    "task": "ask",
-    "skill": "allow",
-    "lsp": "allow",
-    "question": "allow",
-    "webfetch": "allow",
-    "websearch": "allow",
-    "external_directory": "ask",
-    "doom_loop": "ask",
-  },
+  "permissions": [
+    // Read
+    { "action": "read", "resource": "*.env", "effect": "deny" },
+    { "action": "read", "resource": "*", "effect": "allow" },
+    { "action": "glob", "resource": "*", "effect": "allow" },
+    { "action": "grep", "resource": "*", "effect": "allow" },
+    { "action": "external_directory", "resource": "*", "effect": "allow" },
+    // Edit
+    { "action": "edit", "resource": "*", "effect": "allow" },
+    // Shell
+    { "action": "shell", "resource": "rm *", "effect": "deny" },
+    { "action": "shell", "resource": "*", "effect": "allow" },
+    // Git
+    { "action": "shell", "resource": "git status *", "effect": "allow" },
+    { "action": "shell", "resource": "git diff *", "effect": "allow" },
+    { "action": "shell", "resource": "git push *", "effect": "deny" },
+    // Subagents
+    { "action": "subagent", "resource": "*", "effect": "ask" },
+    // Skill
+    { "action": "skill", "resource": "*", "effect": "ask" },
+    // Question
+    { "action": "question", "resource": "*", "effect": "allow" },
+    // Web
+    { "action": "webfetch", "resource": "*", "effect": "allow" },
+    { "action": "websearch", "resource": "*", "effect": "allow" },
+  ],
 }
