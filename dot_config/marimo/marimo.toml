@@ -27,14 +27,14 @@ default_table_max_columns = 50
 default_table_page_size = 10
 default_width = "medium"
 reference_highlighting = true
-theme = "system"
+theme = "light"
 
 [formatting]
 line_length = 79
 
 [keymap]
 destructive_delete = true
-preset = "vim"
+preset = "default"
 
 [keymap.overrides]
 

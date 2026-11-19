@@ -50,15 +50,15 @@
         ./modules/fonts.nix
 
         # Command line programs
+        ./modules/cli/utils.nix
         ./modules/cli/bat.nix
         ./modules/cli/git.nix
         ./modules/cli/tmux.nix
-        ./modules/cli/util.nix
         ./modules/cli/llm.nix
         ./modules/cli/yazi.nix
 
         # Development programs
-        ./modules/dev/just.nix
+        ./modules/dev/utils.nix
         ./modules/dev/nix.nix
         ./modules/dev/python.nix
       ];

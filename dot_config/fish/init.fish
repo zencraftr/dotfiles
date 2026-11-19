@@ -28,10 +28,5 @@ if type -q atuin
   atuin init fish | source
 end
 
-# uv
+# uv and python
 fish_add_path $HOME/.local/bin
-
-# lmstudio
-if test -d $HOME/.lmstudio/bin
-    fish_add_path $HOME/.lmstudio/bin
-end
