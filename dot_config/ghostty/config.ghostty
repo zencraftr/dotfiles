@@ -10,7 +10,4 @@ shell-integration-features = no-cursor
 
 mouse-hide-while-typing = true
 
-window-width = 180
-window-height = 50
-
 copy-on-select = true

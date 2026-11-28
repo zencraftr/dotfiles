@@ -3,7 +3,9 @@
 
   "shell": "fish",
 
-  "model": "opencode-go/kimi-k2.7-code",
+  "model": "opencode-go/claude-haiku-5-5",
+
+  "default_agent": "plan",
 
   "mcp": {
     "servers": {
@@ -18,6 +20,10 @@
         "type": "local",
         "command": ["markitdown-mcp"],
       },
+      // "rider": {
+      //   "type": "remote",
+      //   "url": "http://127.0.0.1:64482/stream",
+      // }
     },
   },
 
@@ -27,11 +33,11 @@
     { "action": "read", "resource": "*", "effect": "allow" },
     { "action": "glob", "resource": "*", "effect": "allow" },
     { "action": "grep", "resource": "*", "effect": "allow" },
-    { "action": "external_directory", "resource": "*", "effect": "allow" },
+    { "action": "external_directory", "resource": "*", "effect": "ask" },
     // Edit
     { "action": "edit", "resource": "*", "effect": "allow" },
     // Shell
-    { "action": "shell", "resource": "rm *", "effect": "deny" },
+    { "action": "shell", "resource": "rm *", "effect": "ask" },
     { "action": "shell", "resource": "*", "effect": "allow" },
     // Git
     { "action": "shell", "resource": "git status *", "effect": "allow" },

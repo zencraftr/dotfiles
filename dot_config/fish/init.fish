@@ -30,3 +30,11 @@ end
 
 # uv and python
 fish_add_path $HOME/.local/bin
+
+# Tmux on Ghostty
+if status is-interactive
+    and test "$TERM_PROGRAM" = "ghostty"
+    and not set -q TMUX
+
+    exec tmux new-session
+end
