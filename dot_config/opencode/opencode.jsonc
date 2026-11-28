@@ -20,6 +20,10 @@
         "type": "local",
         "command": ["markitdown-mcp"],
       },
+      "tmux": {
+        "type": "local",
+        "command": ["npx", "-y", "tmux-mcp", "--shell-type=fish"],
+      },
       // "rider": {
       //   "type": "remote",
       //   "url": "http://127.0.0.1:64482/stream",

@@ -24,10 +24,6 @@ if type -q zoxide
   zoxide init fish | source
 end
 
-if type -q atuin
-  atuin init fish | source
-end
-
 # uv and python
 fish_add_path $HOME/.local/bin
 

@@ -1,6 +1,6 @@
 {
   "buffer_font_family": "JetBrainsMono Nerd Font",
-  "buffer_font_size": 12.5,
+  "buffer_font_size": 12,
 
   "icon_theme": {
     "mode": "system",
@@ -39,7 +39,7 @@
   "terminal": {
     "dock": "right",
     "font_family": "JetBrainsMono Nerd Font",
-    "font_size": 12.5
+    "font_size": 12
   },
 
   "scrollbar": {
