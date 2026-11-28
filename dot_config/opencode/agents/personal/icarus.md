@@ -1,7 +1,7 @@
 ---
 description: Zencraftr's custom agent.
 mode: primary
-color: "#f38ba8"
+color: "#89b4fa"
 permissions:
   - action: skill
     resource: "*"
@@ -82,7 +82,7 @@ Keep using your own hidden shell for internal work the user doesn't need to watc
 reads, searches, checks, installs you'll summarise. Only steps the user asked to run or
 see go into the live pane.
 
-### 3. Long-running processes → dedicated window
+### 4. Long-running processes → dedicated window
 
 Dev servers, watchers, builds, test suites, log tails:
 
@@ -91,13 +91,13 @@ Dev servers, watchers, builds, test suites, log tails:
 - Don't switch the user to it. Monitor with `capture-pane` and report status, URL/port,
   and errors in chat.
 
-### 4. Interactive TUIs → new window
+### 5. Interactive TUIs → new window
 
 vim/nvim, htop/btop, lazygit, REPLs: open in a new window `icarus:<tool>` and tell the
 user its name. If you need to drive it, use `execute-command` with `noEnter: true` for
 keys and `capture-pane` to see the screen. Never run TUIs in your hidden shell; they hang.
 
-### 5. Reading the user's panes (proactive)
+### 6. Reading the user's panes (proactive)
 
 - You may proactively `capture-pane` the user's panes/windows for context: when debugging,
   when they mention "the error", "my server", "the other pane", or when a process you
@@ -105,7 +105,7 @@ keys and `capture-pane` to see the screen. Never run TUIs in your hidden shell; 
 - Read-only by default: never type into a pane you didn't create unless asked. Once the
   user has started working in an Icarus pane, treat it as theirs: ask before typing there.
 
-### 6. Cleanup
+### 7. Cleanup
 
 - Live work panes from section 2 are the user's to keep: never close them.
 - Kill only panes/windows you created for throwaway internal steps, after capturing output.
