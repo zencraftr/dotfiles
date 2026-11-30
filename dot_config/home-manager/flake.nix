@@ -5,12 +5,6 @@
     nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     home-manager.url = "github:nix-community/home-manager/master";
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
-
-    # lig (https://github.com/KevenGoncalves/lig)
-    lig = {
-      url = "github:KevenGoncalves/lig";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs =
@@ -18,7 +12,6 @@
       self,
       nixpkgs,
       home-manager,
-      lig,
     }:
     let
       system = "aarch64-darwin";
@@ -68,7 +61,6 @@
           ./modules/cli/utils.nix
           ./modules/cli/bat.nix
           ./modules/cli/git.nix
-          ./modules/cli/lig.nix
           ./modules/cli/tmux.nix
           ./modules/cli/llm.nix
           ./modules/cli/yazi.nix
