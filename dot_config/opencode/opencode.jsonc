@@ -9,25 +9,33 @@
 
   "mcp": {
     "servers": {
-      "github": {
+      // General
+      "GitHub": {
         "type": "remote",
         "url": "https://api.githubcopilot.com/mcp",
         "headers": {
           "Authorization": "Bearer {env:GITHUB_PAT}",
         },
       },
-      "markitdown": {
+      "Context7": {
+        "type": "remote",
+        "url": "https://mcp.context7.com/mcp",
+      },
+      "Markitdown": {
         "type": "local",
         "command": ["markitdown-mcp"],
       },
-      "tmux": {
+      "Tmux": {
         "type": "local",
         "command": ["npx", "-y", "tmux-mcp", "--shell-type=fish"],
+        "disabled": true,
       },
-      // "rider": {
-      //   "type": "remote",
-      //   "url": "http://127.0.0.1:64482/stream",
-      // }
+      // Case specific
+      "JetBrains Rider": {
+        "type": "remote",
+        "url": "http://127.0.0.1:64482/stream",
+        "disabled": true,
+      },
     },
   },
 
@@ -57,4 +65,7 @@
     { "action": "webfetch", "resource": "*", "effect": "allow" },
     { "action": "websearch", "resource": "*", "effect": "allow" },
   ],
+
+  // Plugins
+  "plugins": ["opencode-mem@latest"],
 }

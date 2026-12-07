@@ -14,5 +14,8 @@ in
     # Convert file to markdown (less token consumption)
     markitdown-all
     markitdown-mcp
+
+    # Convert documents to markdown (OCR)
+    # tesseract or paddleocr
   ];
 }

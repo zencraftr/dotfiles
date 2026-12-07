@@ -24,3 +24,6 @@ alias cm 'chezmoi'
 alias oc 'opencode'
 
 alias lg 'lazygit'
+
+# llm tools
+alias skills 'npx skills'
