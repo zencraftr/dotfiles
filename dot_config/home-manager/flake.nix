@@ -62,7 +62,6 @@
           ./modules/cli/utils.nix
           ./modules/cli/bat.nix
           ./modules/cli/git.nix
-          ./modules/cli/tmux.nix
           ./modules/cli/llm.nix
           ./modules/cli/yazi.nix
 

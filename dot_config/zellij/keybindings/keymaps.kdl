@@ -1,0 +1,27 @@
+preset {
+    name "Keymaps"
+    description "Custom and workflow compatible keymaps"
+    example "{primary} p" "to enter PANE mode"
+    example "{primary} t" "to enter TAB mode"
+    default_mode "normal"
+    defaults {
+        primary "Ctrl"
+        secondary "Ctrl Alt"
+    }
+}
+keybinds {
+    locked {
+        bind "{primary} g" { SwitchToMode "Normal"; }
+    }
+    shared_except "locked" {
+        bind "{primary} g" { SwitchToMode "Locked"; }
+        bind "{secondary} n" { NewPane; }
+    }
+}
+mousebinds {
+    shared {
+        bind "Left" { Click; }
+        bind "ScrollUp" { Scroll 3; }
+        bind "ScrollDown" { Scroll 3; }
+    }
+}
