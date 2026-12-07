@@ -53,6 +53,7 @@
 
           # System
           ./modules/system/aerospace.nix
+          ./modules/system/terminal.nix
 
           # Fonts
           ./modules/fonts.nix

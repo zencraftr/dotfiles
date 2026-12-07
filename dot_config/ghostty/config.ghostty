@@ -2,7 +2,8 @@ font-size = 12
 
 font-thicken = true
 
-theme = catppuccin-mocha.conf
+theme = dark:catppuccin-mocha.conf,light:catppuccin-latte.conf
+title = "Ghostty"
 
 cursor-style = underline
 cursor-style-blink = true
