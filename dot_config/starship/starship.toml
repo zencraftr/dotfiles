@@ -8,7 +8,7 @@ $character
 """
 
 right_format = """
-$conda$python$nix_shell$nodejs$rust
+$conda$python$nix_shell$nodejs$rust$cmake$docker_context$dotnet
 """
 
 [directory]
@@ -39,18 +39,26 @@ renamed = '[+${count}](blue) '
 staged = '[+${count}](green) '
 deleted = '[-${count}](red) '
 
+[cmake]
+format = '[$symbol{$version}]($style) '
+symbol = ""
+version_format = '${raw}'
+
 [conda]
 format = '[$symbol$environment]($style) '
 symbol = ' '
 style = 'green bold'
-
 ignore_base = false
 
-[python]
-format = '[${symbol}${pyenv_prefix}(${version} )(\($virtualenv\) )]($style)'
-symbol = ' '
-style = 'yellow bold'
-python_binary = [['uv', 'run', '--no-python-downloads', '--no-project', 'python']]
+[docker_context]
+format = '[$symbol$context]($style) '
+symbol = ' '
+
+[dotnet]
+format = '[$symbol$tfm]($style)'
+symbol = ' '
+version_format = '$v{raw}'
+style = 'purple bold'
 
 [nix_shell]
 symbol = ' '
@@ -60,8 +68,22 @@ format = '[${symbol}${version}]($style) '
 symbol = ' '
 
 [rust]
-format = '[$symbol${version}]($style)'
+format = '[$symbol${version}]($style) '
 symbol = ' '
+
+[python]
+format = '[${symbol}${pyenv_prefix}(${version} )(\($virtualenv\) )]($style) '
+symbol = ' '
+style = 'yellow bold'
+python_binary = [
+    [
+        'uv',
+        'run',
+        '--no-python-downloads',
+        '--no-project',
+        'python',
+    ],
+]
 
 [palettes.catppuccin_mocha]
 rosewater = "#f5e0dc"
