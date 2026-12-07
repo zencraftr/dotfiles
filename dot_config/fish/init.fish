@@ -18,14 +18,14 @@ if type -q starship
   source $HOME/.config/fish/starship.fish
 end
 
-# tmux
-if test -e $HOME/.config/tmux/init.fish
-    source $HOME/.config/tmux/init.fish
-end
-
 # zoxide
 if type -q zoxide
   zoxide init fish | source
+end
+
+# zellij
+if test -e $HOME/.config/zellij/init.fish
+    source $HOME/.config/zellij/init.fish
 end
 
 # priritise nixpkgs programs

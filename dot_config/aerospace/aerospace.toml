@@ -151,7 +151,7 @@ alt-tab = 'workspace-back-and-forth'
 alt-shift-tab = 'move-workspace-to-monitor --wrap-around next'
 
 # Custom commands
-alt-enter = 'exec-and-forget open -n -a "Ghostty"'
+# alt-enter = 'exec-and-forget open -n -a "Ghostty"'
 alt-c = 'close --quit-if-last-window'
 alt-f = 'fullscreen'
 
