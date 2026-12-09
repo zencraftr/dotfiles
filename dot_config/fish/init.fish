@@ -4,7 +4,7 @@ set -Ux fish_color_scheme "Catppuccin Mocha"
 source $HOME/.config/fish/aliases.fish
 source $HOME/.config/fish/variables.fish
 
-# command not found
+# Command not found
 function fish_command_not_found
     set_color red
     echo -n "Command not found: "
@@ -13,14 +13,26 @@ function fish_command_not_found
     set_color normal
 end
 
-# Starship
-if type -q starship
-  source $HOME/.config/fish/starship.fish
-end
-
 # Zoxide
 if type -q zoxide
   zoxide init fish | source
+end
+
+# Yazi
+if type -q yazi
+    and test -e $HOME/.config/yazi/yazi.fish
+    source $HOME/.config/yazi/yazi.fish
+end
+
+# Starship
+if type -q starship
+    and test -e $HOME/.config/fish/starship.fish
+    source $HOME/.config/fish/starship.fish
+end
+
+# Atuin
+if type -q atuin
+    atuin init fish | source
 end
 
 # Python and uv

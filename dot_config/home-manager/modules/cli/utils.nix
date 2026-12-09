@@ -2,6 +2,7 @@
 
 {
   home.packages = with pkgs; [
+    atuin
     btop
     eza
     fastfetch

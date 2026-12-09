@@ -8,5 +8,8 @@
   "tabs": {
     "mode": "off"
   },
+  "session": {
+    "sidebar": "hide"
+  },
   "animations": true
 }

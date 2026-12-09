@@ -3,7 +3,7 @@
 
   "shell": "fish",
 
-  "model": "opencode-go/claude-haiku-5-5",
+  "model": "opencode-go/kimi-k3.1-pro",
 
   "default_agent": "personal/icarus",
 
@@ -28,7 +28,11 @@
       "Tmux": {
         "type": "local",
         "command": ["npx", "-y", "tmux-mcp", "--shell-type=fish"],
-        "disabled": true,
+        "disabled": false,
+      },
+      "Atuin": {
+        "type": "local",
+        "command": ["atuin", "mcp"],
       },
       // Case specific
       "JetBrains Rider": {
