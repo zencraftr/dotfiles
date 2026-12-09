@@ -2,7 +2,6 @@
 {
   home.packages = with pkgs; [
     ghostty-bin
-    zellij-unwrapped
   ];
 
   programs.tmux = {

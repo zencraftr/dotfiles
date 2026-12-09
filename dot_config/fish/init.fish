@@ -1,6 +1,9 @@
 set fish_greeting
 set -Ux fish_color_scheme "Catppuccin Mocha"
 
+source $HOME/.config/fish/aliases.fish
+source $HOME/.config/fish/variables.fish
+
 # command not found
 function fish_command_not_found
     set_color red
@@ -10,26 +13,27 @@ function fish_command_not_found
     set_color normal
 end
 
-source $HOME/.config/fish/aliases.fish
-source $HOME/.config/fish/variables.fish
-
-# starship
+# Starship
 if type -q starship
   source $HOME/.config/fish/starship.fish
 end
 
-# zoxide
+# Zoxide
 if type -q zoxide
   zoxide init fish | source
 end
 
-# zellij
-if test -e $HOME/.config/zellij/init.fish
-    source $HOME/.config/zellij/init.fish
-end
+# Python and uv
+fish_add_path $HOME/.local/bin
 
-# priritise nixpkgs programs
+# Prioritise nixpkgs programs (e.g. git)
 fish_add_path --prepend $HOME/.nix-profile/bin
 
-# uv and python
-fish_add_path $HOME/.local/bin
+# Multiplexer to run only on ghostty, avoids terminal editors (e.g Zed).
+if type -q tmux
+    and status is-interactive
+    and test "$TERM_PROGRAM" = "ghostty"
+    and not set -q TMUX
+
+    exec tmux new-session
+end
