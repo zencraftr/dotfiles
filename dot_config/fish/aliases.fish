@@ -25,5 +25,7 @@ alias oc 'opencode'
 
 alias lg 'lazygit'
 
+alias fa 'fastfetch'
+
 # llm tools
 alias skills 'npx skills'
