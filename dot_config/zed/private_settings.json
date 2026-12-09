@@ -33,8 +33,10 @@
     "button": false
   },
   "agent": {
-    "dock": "right",
-    "sidebar_side": "right"
+    "threads_sidebar": {
+      "position": "right"
+    },
+    "dock": "right"
   },
   "terminal": {
     "dock": "right",

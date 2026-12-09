@@ -55,24 +55,29 @@ format = '[$symbol$context]($style) '
 symbol = ' '
 
 [dotnet]
-format = '[$symbol$tfm]($style)'
-symbol = ' '
+format = '[$symbol$tfm]($style) '
 version_format = '$v{raw}'
+symbol = ' '
 style = 'purple bold'
+
+[java]
+format = 'via [$symbol$version]($style) '
+symbol = " "
+style = 'red bold'
 
 [nix_shell]
 symbol = ' '
 
 [nodejs]
-format = '[${symbol}${version}]($style) '
+format = '[$symbol$version]($style) '
 symbol = ' '
 
 [rust]
-format = '[$symbol${version}]($style) '
+format = '[$symbol$version]($style) '
 symbol = ' '
 
 [python]
-format = '[${symbol}${pyenv_prefix}(${version} )(\($virtualenv\) )]($style) '
+format = '[$symbol${pyenv_prefix}($version) (\($virtualenv\))]($style) '
 symbol = ' '
 style = 'yellow bold'
 python_binary = [
