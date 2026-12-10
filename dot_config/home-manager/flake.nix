@@ -69,6 +69,9 @@
           ./modules/dev/utils.nix
           ./modules/dev/nix.nix
           ./modules/dev/python.nix
+
+          # Apps
+          ./modules/apps/graphics.nix
         ];
       };
     };
