@@ -21,12 +21,14 @@ end
 # Yazi
 if type -q yazi
     and test -e $HOME/.config/yazi/yazi.fish
+
     source $HOME/.config/yazi/yazi.fish
 end
 
 # Starship
 if type -q starship
     and test -e $HOME/.config/fish/starship.fish
+
     source $HOME/.config/fish/starship.fish
 end
 
@@ -41,11 +43,11 @@ fish_add_path $HOME/.local/bin
 # Prioritise nixpkgs programs (e.g. git)
 fish_add_path --prepend $HOME/.nix-profile/bin
 
-# Multiplexer to run only on ghostty, avoids terminal editors (e.g Zed).
-if type -q tmux
-    and status is-interactive
-    and test "$TERM_PROGRAM" = "ghostty"
+# Start a dedicated tmux session only for Kitty
+if status is-interactive;
+    and set -q KITTY_WINDOW_ID;
+    and type -q tmux
     and not set -q TMUX
 
-    exec tmux new-session
+    exec tmux new-session -A -s tmux
 end
