@@ -89,15 +89,4 @@ Before reading any file, check its size (`ls -lh` or `wc -c`).
 
 ### 7. Report what you did
 
-Tell me which files were converte files and which sections you actually read.
-
-## tmux
-
-At the start of any task that runs commands the user wants to see, check `echo "${TMUX:-}"`.
-
-- Empty → not in tmux: work normally and ignore tmux.
-- Set → **load the `tmux-workflow` skill before running anything user-facing** and follow it
-  for live work panes, long-running processes, TUIs, reading the user's panes and cleanup.
-- New panes and windows run **fish**: write commands valid for fish (`set -x X 1`, no heredocs;
-  use `bash -c '...'` for complex logic).
-- Internal work (reads, searches, checks) stays in your hidden shell.
+Tell me which files were converted and which sections you actually read.
