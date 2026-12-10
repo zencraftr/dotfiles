@@ -25,6 +25,4 @@ alias oc 'opencode'
 
 alias lg 'lazygit'
 
-alias fa 'fastfetch --logo-type kitty-icat --logo ~/.config/fastfetch/logo.gif'
-
 alias skills 'npx skills'

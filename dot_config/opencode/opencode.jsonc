@@ -3,7 +3,7 @@
 
   "shell": "fish",
 
-  "model": "opencode-go/kimi-k3.1-pro",
+  "model": "opencode-go/kimi-k3",
 
   "default_agent": "personal/icarus",
 
@@ -25,10 +25,6 @@
         "type": "local",
         "command": ["markitdown-mcp"],
       },
-      "Tmux": {
-        "type": "local",
-        "command": ["npx", "-y", "tmux-mcp", "--shell-type=fish"],
-      },
       "Atuin": {
         "type": "local",
         "command": ["atuin", "mcp"],
@@ -36,12 +32,17 @@
       // Case specific
       "JetBrains Rider": {
         "type": "remote",
-        "url": "http://127.0.0.1:64482/stream",
+        "url": "http://localhost:64482/stream",
         "disabled": true,
       },
       "Blender": {
         "type": "local",
         "command": ["uvx", "mcp-for-blender"],
+        "disabled": true,
+      },
+      "Tmux": {
+        "type": "local",
+        "command": ["npx", "-y", "tmux-mcp", "--shell-type=fish"],
         "disabled": true,
       },
     },
