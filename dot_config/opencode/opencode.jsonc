@@ -28,7 +28,6 @@
       "Tmux": {
         "type": "local",
         "command": ["npx", "-y", "tmux-mcp", "--shell-type=fish"],
-        "disabled": false,
       },
       "Atuin": {
         "type": "local",
@@ -38,6 +37,11 @@
       "JetBrains Rider": {
         "type": "remote",
         "url": "http://127.0.0.1:64482/stream",
+        "disabled": true,
+      },
+      "Blender": {
+        "type": "local",
+        "command": ["uvx", "mcp-for-blender"],
         "disabled": true,
       },
     },
