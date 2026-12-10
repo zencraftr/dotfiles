@@ -7,7 +7,6 @@
     eza
     fastfetch
     gomi
-    kitty
     starship
     tldr
     unzip
