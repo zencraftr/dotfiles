@@ -75,6 +75,11 @@
     { "action": "websearch", "resource": "*", "effect": "allow" },
   ],
 
+  "compaction": {
+    "auto": true,
+    "buffer": "20%",
+  },
+
   // Plugins
   "plugins": ["opencode-mem@latest"],
 }
