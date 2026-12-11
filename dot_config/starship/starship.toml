@@ -66,10 +66,13 @@ symbol = " "
 style = 'red bold'
 
 [nix_shell]
+format = '[$symbol nix-shell]($style) '
 symbol = ' '
+style = 'bold blue'
+heuristic = true
 
 [nodejs]
-format = '[$symbol$version]($style) '
+format = '[$symbol$version \(ephemeral\)]($style) '
 symbol = ' '
 
 [rust]

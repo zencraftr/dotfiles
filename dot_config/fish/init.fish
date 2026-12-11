@@ -18,6 +18,11 @@ if type -q zoxide
   zoxide init fish | source
 end
 
+# Atuin
+if type -q atuin
+    atuin init fish | source
+end
+
 # Yazi
 if type -q yazi
     and test -e $HOME/.config/yazi/yazi.fish
@@ -32,13 +37,4 @@ if type -q starship
     source $HOME/.config/fish/starship.fish
 end
 
-# Atuin
-if type -q atuin
-    atuin init fish | source
-end
-
-# Python and uv
-fish_add_path $HOME/.local/bin
-
-# Prioritise nixpkgs programs (e.g. git)
-fish_add_path --prepend $HOME/.nix-profile/bin
+source $HOME/.config/home-manager/config.fish
