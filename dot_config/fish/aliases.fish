@@ -2,7 +2,6 @@ alias ls 'eza --color=always --icons=auto --group-directories-first'
 alias ll 'ls --long'
 alias la 'ls --all'
 alias tree 'eza --tree --git-ignore --color=always --icons=auto'
-alias tree4 'tree --level=4'
 
 alias cat 'bat'
 alias man 'batman'

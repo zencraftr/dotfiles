@@ -18,6 +18,20 @@
     "args": ["--verbose", "--force", "re-add", "$ZED_FILE"],
     "save": "current",
   },
+  {
+    "label": "Chezmoi: destroy source file",
+    "command": "chezmoi",
+    "args": [
+      "--verbose",
+      "--force",
+      "destroy",
+      "(",
+      "chezmoi target-path",
+      "$ZED_FILE",
+      ")",
+    ],
+    "save": "current",
+  },
 
   // Git
   {
