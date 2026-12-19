@@ -47,7 +47,6 @@
             home.packages = with pkgs; [
               # Required packages
               chezmoi
-              nodejs
             ];
           }
 
@@ -69,9 +68,7 @@
           ./modules/dev/utils.nix
           ./modules/dev/nix.nix
           ./modules/dev/python.nix
-
-          # Apps
-          ./modules/apps/graphics.nix
+          # ./modules/dev/docker.nix
         ];
       };
     };

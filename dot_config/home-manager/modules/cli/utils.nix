@@ -7,6 +7,7 @@
     eza
     fastfetch
     gomi
+    gum
     starship
     tldr
     unzip

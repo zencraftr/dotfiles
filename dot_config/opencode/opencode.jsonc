@@ -30,19 +30,14 @@
         "command": ["atuin", "mcp"],
       },
       // Case specific
-      "JetBrains Rider": {
-        "type": "remote",
-        "url": "http://localhost:64482/stream",
-        "disabled": true,
-      },
-      "Blender": {
-        "type": "local",
-        "command": ["uvx", "mcp-for-blender"],
-        "disabled": true,
-      },
       "Tmux": {
         "type": "local",
         "command": ["npx", "-y", "tmux-mcp", "--shell-type=fish"],
+        "disabled": true,
+      },
+      "OpenAlex": {
+        "type": "remote",
+        "url": "https://mcp.openalex.org/mcp",
         "disabled": true,
       },
     },
